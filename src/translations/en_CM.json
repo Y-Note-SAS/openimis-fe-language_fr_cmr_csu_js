@@ -1009,6 +1009,7 @@
     "medical.service.deleteDialog.yes.button": "Yes",
     "medical.service.deleteService.tooltip": "Delete service",
     "medical.service.deleteServiceDialog.message": "Are you sure you want to delete this service?",
+    "medical.medicalService.createMedicalService.mutationLabel": "Create Medical Service",
     "medical.service.update.mutationLabel": "Update Medical Service",
     "medical.item.MedicalItemOverview.newTitle": "New Medical Item",
     "medical.item.medicalItemSummaries": "{count} medical item(s) found",

@@ -1009,6 +1009,7 @@
     "medical.service.deleteDialog.yes.button": "Oui",
     "medical.service.deleteService.tooltip": "Supprimer l'acte",
     "medical.service.deleteServiceDialog.message": "Êtes-vous sûr de vouloir supprimer cet acte?",
+    "medical.medicalService.createMedicalService.mutationLabel": "Créer acte",
     "medical.service.update.mutationLabel": "Modifier acte",
     "medical.item.MedicalItemOverview.newTitle": "Nouvel article médical",
     "medical.item.medicalItemSummaries": "{count} article(s) médical(aux) trouvé(s)",
